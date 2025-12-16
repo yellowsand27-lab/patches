@@ -3,8 +3,8 @@ IDEA additional info:
 Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
 <+>UTF-8
 ===================================================================
---- paradoxlabs/patched/tokenbase/Model/AbstractMethod.php	(revision a456a7dd51b76c5ab919930018e4f95e17ec45a9)
-+++ paradoxlabs/patched/tokenbase/Model/AbstractMethod.php	(date 1765911221505)
+--- vendor/paradoxlabs/tokenbase/Model/AbstractMethod.php	(revision a456a7dd51b76c5ab919930018e4f95e17ec45a9)
++++ vendor/paradoxlabs/tokenbase/Model/AbstractMethod.php	(date 1765911221505)
 @@ -1433,7 +1433,7 @@
       * @inheritdoc
       * @deprecated
